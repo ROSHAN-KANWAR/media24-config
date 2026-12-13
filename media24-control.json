@@ -1,5 +1,5 @@
 {
-  "app_active": true,
+  "app_active": false,
   "title": "Service Temporarily Paused",
   "message": "App services are currently paused due to pending administrative clearance. Please contact the developer to restore access.",
   "contact_phone": "+91XXXXXXXXXX"
